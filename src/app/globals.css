@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background: #fffdf8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 14% 10%, rgba(191, 232, 214, 0.38), transparent 24rem),
+    radial-gradient(circle at 88% 18%, rgba(248, 200, 216, 0.28), transparent 20rem),
+    linear-gradient(180deg, #fffdf8 0%, #ffffff 48%, #f7fcf9 100%);
+  color: #33423f;
+  font-family: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", system-ui, sans-serif;
+}
+
+button {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(169, 220, 200, 0.55);
+}
+
+.watercolor-card {
+  border: 1px solid rgba(169, 220, 200, 0.62);
+  background:
+    radial-gradient(circle at 18% 0%, rgba(191, 232, 214, 0.32), transparent 12rem),
+    rgba(255, 255, 255, 0.82);
+  box-shadow: 0 18px 50px rgba(78, 143, 126, 0.12);
+  backdrop-filter: blur(10px);
+}
+
+.paper-texture {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.72), rgba(255, 255, 255, 0.72)),
+    radial-gradient(circle at 1px 1px, rgba(78, 143, 126, 0.08) 1px, transparent 0);
+  background-size: auto, 18px 18px;
+}
